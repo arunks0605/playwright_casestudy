@@ -1,0 +1,9 @@
+{
+    "phones": [
+        {
+            "phone_samusung": "Samsung galaxy s6",
+            "phone_nokia": "Nokia lumia",
+            "phone_nexus": "Nexus"
+        }
+    ]
+}
